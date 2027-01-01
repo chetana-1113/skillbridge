@@ -268,12 +268,30 @@ npm run build
 For full end-to-end manual QA steps, see [TESTING_CHECKLIST.md](./TESTING_CHECKLIST.md).
 
 ## 16. Screenshots
-Add screenshots of your running/deployed app here before final submission:
-- _[Placeholder: Landing Page]_
-- _[Placeholder: User Dashboard]_
-- _[Placeholder: Skill Matching Engine]_
-- _[Placeholder: Exchange Requests & Learning Sessions]_
-- _[Placeholder: Admin Dashboard]_
+
+### Landing Page (Desktop)
+![SkillBridge Landing Page – Desktop](./screenshots/landing-desktop.png)
+
+### Landing Page (Responsive / Mobile)
+![SkillBridge Landing Page – Responsive](./screenshots/landing-mobile.png)
+
+### User Dashboard
+![SkillBridge User Dashboard](./screenshots/dashboard.png)
+
+### Explore Skills
+![SkillBridge Explore Skills](./screenshots/explore-skills.png)
+
+### Skill Matching Engine
+![SkillBridge Skill Matching Engine](./screenshots/skill-matching.png)
+
+### User Profile (Live MongoDB Skills)
+![SkillBridge User Profile](./screenshots/user-profile.png)
+
+### Learning Sessions
+![SkillBridge Learning Sessions](./screenshots/learning-sessions.png)
+
+### Reviews & Ratings
+![SkillBridge Reviews and Ratings](./screenshots/reviews-ratings.png)
 
 ## 17. Live Application URL
 - **Frontend (Vercel):** _[Add your deployed Vercel URL after deployment]_
